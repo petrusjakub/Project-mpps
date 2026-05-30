@@ -1,0 +1,24 @@
+{
+  "project_type": "Single-page HTML product page for MPPS insurance",
+  "language": "HTML/CSS/JavaScript (all inline, self-contained)",
+  "build_system": "None - single HTML file",
+  "test_framework": "Manual browser testing - open file in browser",
+  "build_command": "N/A - single HTML file",
+  "test_command": "python3 -m http.server 8000 (to serve and test locally)",
+  "verification_instructions": "Open index.html in browser, verify all tabs work, calculator produces correct results, WA links redirect correctly, FAQ accordion works",
+  "snapshot_or_generated_files": null,
+  "setup_instructions": "No setup needed - all work is creating a single HTML file",
+  "environment_constraints": "INTEGRATIONS_ONLY network - cannot install any packages. Must use pre-installed Python with standard library for XLSX parsing. Final output is self-contained HTML with inline CSS/JS.",
+  "contribution_requirements": "Output must be masterpiece quality, error-free. Calculator must work correctly with exact premium data from XLSX.",
+  "key_patterns": "Follow index (17).html template: same CSS classes, same tab navigation pattern, same card-based layout, same green Manulife branding, same WA banner/floating button pattern, same FAQ accordion JS, same calculator structure",
+  "relevant_files": [
+    "/projects/sandbox/Project-mpps/index (17).html",
+    "/projects/sandbox/Project-mpps/premium_data.json",
+    "/projects/sandbox/Project-mpps/A. Brosur - MPPS.xlsx",
+    "/projects/sandbox/Project-mpps/B. Tabel Premi MPPS Versi Quick PDF.xlsx",
+    "/projects/sandbox/Project-mpps/FAQ Produk Manulife Perlindungan Pendidikan Syariah (MPPS) 2024.xlsx",
+    "/projects/sandbox/Project-mpps/D. Materi Training MPPS (1).xlsx",
+    "/projects/sandbox/Project-mpps/Ketentuan Khusus MPPS.xlsx"
+  ],
+  "directory_structure": "Flat directory with XLSX/PDF source files and template HTML. premium_data.json contains extracted premium calculator data."
+}

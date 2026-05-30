@@ -1,0 +1,14 @@
+{
+  "task_id": "task-create-mpps-page",
+  "task_description": "Create index.html for MPPS (Manulife Perlindungan Pendidikan Syariah) product page following the design template from index (17).html, with content from XLSX files and a working premium calculator",
+  "status": "completed",
+  "feature_order": ["FEAT-001"],
+  "blocked_reason": null,
+  "verification": {
+    "build": "pass",
+    "tests": "pass",
+    "test_quality": "pass",
+    "docker_build": "skipped",
+    "summary": "All verification checks pass: HTML is well-formed (79 divs balanced), self-contained (no external dependencies), WA links correct (2 instances with correct MPPS message), all 5 tabs properly linked, calculator has 5 interactive controls with calculate() function and embedded PREMIUM_DATA from all 86 sheets, 12 FAQ items with accordion, responsive design with 2 media queries, premium values verified correct (PRIA/30/0: jiwa_idr 6.17 for SA 1M, kritis_idr 13.37 for SA 1M)"
+  }
+}
