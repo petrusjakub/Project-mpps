@@ -1,0 +1,7 @@
+{
+  "task_id": "task-create-mpps-page",
+  "task_description": "Create index.html for MPPS (Manulife Perlindungan Pendidikan Syariah) product page following the design template from index (17).html, with content from XLSX files and a working premium calculator",
+  "status": "in_progress",
+  "feature_order": ["FEAT-001"],
+  "blocked_reason": null
+}
